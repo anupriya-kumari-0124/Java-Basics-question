@@ -18,9 +18,16 @@ public class largestNumber {
          else if( b >= a && b >= c){
             System.out.println("b is the gretest number");
          }
-         else{
+         else if(a==b || a==c){
+            System.out.println("both number are equal");
+         }
+         else if(b==c){
+          System.out.println("both number are equal");
+         }
+         else {
             System.out.println("c is the gretest number");
          }
+         
          sc.close();
     }
 
